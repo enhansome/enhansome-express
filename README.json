@@ -19,7 +19,7 @@
             "open_issues": 400,
             "owner": "jaredhanson",
             "repo": "passport",
-            "stars": 23515,
+            "stars": 23514,
             "topics": [
               "express",
               "nodejs",
@@ -49,7 +49,7 @@
             "open_issues": 174,
             "owner": "expressjs",
             "repo": "multer",
-            "stars": 12089,
+            "stars": 12091,
             "topics": []
           },
           "first_seen": "2026-08-28T07:03:52.758Z"
@@ -70,7 +70,7 @@
             "open_issues": 6,
             "owner": "helmetjs",
             "repo": "helmet",
-            "stars": 10750,
+            "stars": 10748,
             "topics": [
               "helmet",
               "http-headers",
@@ -97,7 +97,7 @@
             "open_issues": 6,
             "owner": "helmetjs",
             "repo": "helmet",
-            "stars": 10750,
+            "stars": 10748,
             "topics": [
               "helmet",
               "http-headers",
@@ -124,7 +124,7 @@
             "open_issues": 27,
             "owner": "expressjs",
             "repo": "morgan",
-            "stars": 8202,
+            "stars": 8201,
             "topics": [
               "express",
               "javascript",
@@ -150,7 +150,7 @@
             "open_issues": 27,
             "owner": "expressjs",
             "repo": "morgan",
-            "stars": 8202,
+            "stars": 8201,
             "topics": [
               "express",
               "javascript",
@@ -203,7 +203,7 @@
             "open_issues": 54,
             "owner": "expressjs",
             "repo": "cors",
-            "stars": 6199,
+            "stars": 6198,
             "topics": [
               "cors",
               "expressjs",
@@ -364,7 +364,7 @@
             "open_issues": 64,
             "owner": "auth0",
             "repo": "express-jwt",
-            "stars": 4510,
+            "stars": 4511,
             "topics": [
               "express-jwt",
               "jwt"
@@ -1026,8 +1026,8 @@
             "id": 1192269209,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-23T20:44:06Z",
-            "open_issues": 0,
+            "last_commit": "2026-11-30T02:10:24Z",
+            "open_issues": 3,
             "owner": "Guard-Core",
             "repo": "guard-core-ts",
             "stars": 1,
@@ -1522,7 +1522,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:54:58.348Z",
+    "last_updated": "2026-11-30T04:29:26.979Z",
     "original_repository_info": {
       "archived": false,
       "description": "这个仓库主要是收集 Express 好用的中间件、新闻资讯、网站等，这是我在基于Express开发web应用过程中搜集到的一些插件和看到的一些好的内容。",

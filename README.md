@@ -58,7 +58,7 @@
 ## 官方网站
 
 * [Official website](http://expressjs.com) - Express官方网站
-* [GitHub repository](https://github.com/expressjs/express) ⭐ 69,682 | 🐛 267 | 🌐 JavaScript | 📅 2026-11-19 - Express GitHub仓库
+* [GitHub repository](https://github.com/expressjs/express) ⭐ 69,707 | 🐛 268 | 🌐 JavaScript | 📅 2026-11-19 - Express GitHub仓库
 
 ## 中文文档
 
@@ -67,22 +67,22 @@
 
 ## 中间件
 
-* [passport](https://github.com/jaredhanson/passport) ⭐ 23,515 | 🐛 400 | 🌐 JavaScript | 📅 2024-08-16 - 用于认证的 Express 中间件模块。
-* [Multer](https://github.com/expressjs/multer) ⭐ 12,089 | 🐛 174 | 🌐 JavaScript | 📅 2026-11-01 - 官方推荐的文件上传中间件。
-* [helmet](https://github.com/helmetjs/helmet) ⭐ 10,750 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-23 - 最大程度的确保我们 API 的安全性，应用程序应对多种类型的攻击。
+* [passport](https://github.com/jaredhanson/passport) ⭐ 23,514 | 🐛 400 | 🌐 JavaScript | 📅 2024-08-16 - 用于认证的 Express 中间件模块。
+* [Multer](https://github.com/expressjs/multer) ⭐ 12,091 | 🐛 174 | 🌐 JavaScript | 📅 2026-11-01 - 官方推荐的文件上传中间件。
+* [helmet](https://github.com/helmetjs/helmet) ⭐ 10,748 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-23 - 最大程度的确保我们 API 的安全性，应用程序应对多种类型的攻击。
   部分 Express 中间件组件：
-* [helmet](https://github.com/helmetjs/helmet) ⭐ 10,750 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-23 - 一个模块，用于通过设置各种 HTTP 头来帮助保护应用程序。
-* [morgan](https://github.com/expressjs/morgan) ⭐ 8,202 | 🐛 27 | 🌐 JavaScript | 📅 2026-11-01 - HTTP请求日志中间件。
-* [morgan](https://github.com/expressjs/morgan) ⭐ 8,202 | 🐛 27 | 🌐 JavaScript | 📅 2026-11-01 - 先前为 logger。
+* [helmet](https://github.com/helmetjs/helmet) ⭐ 10,748 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-23 - 一个模块，用于通过设置各种 HTTP 头来帮助保护应用程序。
+* [morgan](https://github.com/expressjs/morgan) ⭐ 8,201 | 🐛 27 | 🌐 JavaScript | 📅 2026-11-01 - HTTP请求日志中间件。
+* [morgan](https://github.com/expressjs/morgan) ⭐ 8,201 | 🐛 27 | 🌐 JavaScript | 📅 2026-11-01 - 先前为 logger。
 * [express-session](https://github.com/expressjs/session) ⭐ 6,356 | 🐛 104 | 🌐 JavaScript | 📅 2026-11-28 - 先前为 express.session。
-* [cors](https://github.com/expressjs/cors) ⭐ 6,199 | 🐛 54 | 🌐 JavaScript | 📅 2026-06-02 - 跨域资源共享。
+* [cors](https://github.com/expressjs/cors) ⭐ 6,198 | 🐛 54 | 🌐 JavaScript | 📅 2026-06-02 - 跨域资源共享。
   * [HTTP访问控制(CORS)](https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Access_control_CORS)
 * [body-parser](https://github.com/expressjs/body-parser) ⭐ 5,504 | 🐛 55 | 🌐 JavaScript | 📅 2026-11-15 - 转换body内容的中间件，用于处理 JSON, Raw, Text 和 URL 编码的数据。
 * [body-parser](https://github.com/expressjs/body-parser) ⭐ 5,504 | 🐛 55 | 🌐 JavaScript | 📅 2026-11-15 - 中间件用来解析http请求体，先前为 express.bodyParser、json 和 urlencoded。另请参阅：
   * [raw-body](https://github.com/stream-utils/raw-body) ⭐ 406 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-08
   * [co-body](https://github.com/visionmedia/co-body) ⭐ 324 | 🐛 10 | 🌐 JavaScript | 📅 2024-06-05
   * [body](https://github.com/raynos/body) ⭐ 120 | 🐛 8 | 🌐 JavaScript | 📅 2024-02-27
-* [express-jwt](https://github.com/auth0/express-jwt) ⭐ 4,510 | 🐛 64 | 🌐 TypeScript | 📅 2026-06-25 - 产生唯一的基于用户信息.令牌
+* [express-jwt](https://github.com/auth0/express-jwt) ⭐ 4,511 | 🐛 64 | 🌐 TypeScript | 📅 2026-06-25 - 产生唯一的基于用户信息.令牌
 * [compression](https://github.com/expressjs/compression) ⭐ 2,810 | 🐛 31 | 🌐 JavaScript | 📅 2026-10-01 - 中间件负责压缩响应的json数据和静态文件为GZIP格式，Nginx做此类事情效率更高。
 * [compression](https://github.com/expressjs/compression) ⭐ 2,810 | 🐛 31 | 🌐 JavaScript | 📅 2026-10-01 - 压缩和处理静态内容。
 * [csurf](https://github.com/expressjs/csurf) ⚠️ Archived - 先前为 express.csrf。
@@ -109,7 +109,7 @@
 * [express-simple-cdn](https://github.com/jamiesteven/express-simple-cdn) ⚠️ Archived - Express 中间件模块，将 CDN 用于静态资产，具有多主机支持（例如:cdn1.host.com、cdn2.host.com）。
 * [static-expiry](https://github.com/paulwalker/connect-static-expiry) ⭐ 32 | 🐛 5 | 🌐 JavaScript | 📅 2018-05-27 - 静态资产的指纹式 URL 或高速缓存头，包含对一个或多个外部域的支持。
 * [express-uncapitalize](https://github.com/jamiesteven/express-uncapitalize) ⚠️ Archived - 中间件模块，用于将包含大写字母的 HTTP 请求转换为标准的小写形式。
-* [@guardcore/express](https://github.com/Guard-Core/guard-core-ts/tree/master/packages/express) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-23 - 安全中间件，提供 IP 黑白名单、限流与自动封禁、渗透攻击检测。
+* [@guardcore/express](https://github.com/Guard-Core/guard-core-ts/tree/master/packages/express) ⭐ 1 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-30 - 安全中间件，提供 IP 黑白名单、限流与自动封禁、渗透攻击检测。
 * [cluster](https://nodejs.org/api/cluster.html) - Nodejs应用生成多个进程，并行运行。
 * [@openreceive/express](https://openreceive.org/integrations/express) - 开源（MIT）收款中间件：在自己的 Express 应用中接收比特币闪电网络付款，直接到账自己的钱包（NWC）；客户也可用 USDT、USDC 支付，仍以比特币到账。
 * [@usagerail/node](https://usagerail.com/docs/express) - 给收费 API 用的 Express 中间件（MIT），在请求进入路由前校验 API key、按客户限流并检查用量额度；按请求或 token 计量，套餐对超额用量收费时，每个计费周期结束后把用量发到你自己的 Stripe 账户，由 Stripe 出账。
@@ -188,4 +188,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
